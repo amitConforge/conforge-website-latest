@@ -1,59 +1,59 @@
 {
  "/ before": {
-  "ready": 5677,
-  "dataStart": 1644,
+  "ready": 5940,
+  "dataStart": 1654,
   "dataRequests": 1,
-  "scriptsDone": 1618,
+  "scriptsDone": 1619,
   "film": true
  },
  "/ after": {
-  "ready": 4973,
-  "dataStart": 348,
+  "ready": 5105,
+  "dataStart": 318,
   "dataRequests": 1,
-  "scriptsDone": 945,
+  "scriptsDone": 954,
   "film": true
  },
  "/how-it-works.html before": {
-  "ready": 5515,
-  "dataStart": 1580,
+  "ready": 5591,
+  "dataStart": 1586,
   "dataRequests": 1,
-  "scriptsDone": 1550,
+  "scriptsDone": 1547,
   "film": true
  },
  "/how-it-works.html after": {
-  "ready": 4966,
-  "dataStart": 317,
+  "ready": 4954,
+  "dataStart": 283,
   "dataRequests": 1,
-  "scriptsDone": 895,
+  "scriptsDone": 886,
   "film": true
  },
  "/motion-sense-labs.html before": {
-  "ready": 5374,
-  "dataStart": 1405,
+  "ready": 5405,
+  "dataStart": 1403,
   "dataRequests": 1,
-  "scriptsDone": 1371,
+  "scriptsDone": 1367,
   "film": true
  },
  "/motion-sense-labs.html after": {
-  "ready": 4927,
-  "dataStart": 281,
+  "ready": 4950,
+  "dataStart": 306,
   "dataRequests": 1,
-  "scriptsDone": 899,
+  "scriptsDone": 906,
   "film": true
  },
  "/super-intelligence.html before": {
-  "ready": 5322,
-  "dataStart": 1409,
+  "ready": 5364,
+  "dataStart": 1410,
   "dataRequests": 1,
-  "scriptsDone": 1370,
+  "scriptsDone": 1369,
   "film": true
  },
  "/super-intelligence.html after": {
-  "ready": 4760,
-  "dataStart": 295,
+  "ready": 4773,
+  "dataStart": 313,
   "dataRequests": 1,
   "scriptsDone": 895,
   "film": true
  }
 }
-[35 "measure site speed 1798651039865" closed]
+[3 "measure site speed 1798655416323" closed]
