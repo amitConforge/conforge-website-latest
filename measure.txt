@@ -1,0 +1,59 @@
+{
+ "/ before": {
+  "ready": 5677,
+  "dataStart": 1644,
+  "dataRequests": 1,
+  "scriptsDone": 1618,
+  "film": true
+ },
+ "/ after": {
+  "ready": 4973,
+  "dataStart": 348,
+  "dataRequests": 1,
+  "scriptsDone": 945,
+  "film": true
+ },
+ "/how-it-works.html before": {
+  "ready": 5515,
+  "dataStart": 1580,
+  "dataRequests": 1,
+  "scriptsDone": 1550,
+  "film": true
+ },
+ "/how-it-works.html after": {
+  "ready": 4966,
+  "dataStart": 317,
+  "dataRequests": 1,
+  "scriptsDone": 895,
+  "film": true
+ },
+ "/motion-sense-labs.html before": {
+  "ready": 5374,
+  "dataStart": 1405,
+  "dataRequests": 1,
+  "scriptsDone": 1371,
+  "film": true
+ },
+ "/motion-sense-labs.html after": {
+  "ready": 4927,
+  "dataStart": 281,
+  "dataRequests": 1,
+  "scriptsDone": 899,
+  "film": true
+ },
+ "/super-intelligence.html before": {
+  "ready": 5322,
+  "dataStart": 1409,
+  "dataRequests": 1,
+  "scriptsDone": 1370,
+  "film": true
+ },
+ "/super-intelligence.html after": {
+  "ready": 4760,
+  "dataStart": 295,
+  "dataRequests": 1,
+  "scriptsDone": 895,
+  "film": true
+ }
+}
+[35 "measure site speed 1798651039865" closed]
